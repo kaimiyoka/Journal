@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "562858899565",
+    "project_id": "jamesapp-8a96e",
+    "storage_bucket": "jamesapp-8a96e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:562858899565:android:944b7ceb80235470bf6764",
+        "android_client_info": {
+          "package_name": "com.example.james"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHrMXzTt9OvJzycB9gEuLGaboS5M-wj0w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
